@@ -206,7 +206,7 @@ function showTFResult() {
 
         '<button onclick="restartTF()">ပြန်လည်ဖြေဆိုရန်</button>' +
 
-        '<a href="quiz.html">Quiz ပင်မစာမျက်နှာ</a>' +
+        '<a href="Quiz.html">Quiz ပင်မစာမျက်နှာ</a>' +
 
         '</div>';
 
@@ -220,7 +220,7 @@ function restartTF() {
 
     tfAnswered = false;
 
-    showTF();
+    location.reload();
 
 }
 showTF();
