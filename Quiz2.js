@@ -219,7 +219,7 @@ function showMCResult() {
 
         '<button onclick="restartMC()">ပြန်လည်ဖြေဆိုရန်</button>' +
 
-        '<a href="quiz.html">Quiz ပင်မစာမျက်နှာ</a>' +
+        '<a href="Quiz.html">Quiz ပင်မစာမျက်နှာ</a>' +
 
         '</div>';
 
